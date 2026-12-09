@@ -1209,7 +1209,7 @@ main .description {
 }
 /* --- Short project format (test) --- */
 .project-info p.card-line {
-  max-height: 3.3em;
+  max-height: 3.8em;
   padding: 0.15em 1.5em 0.35em 1.5em;
 }
 .project-info p.card-outcome { padding-bottom: 1em; }
