@@ -1208,18 +1208,12 @@ main .description {
     font-weight: 500;
 }
 /* --- Short project format (test) --- */
-.project-info p.card-line {
-  max-height: 3.8em;
-  padding: 0.15em 1.5em 0.35em 1.5em;
-}
-.project-info p.card-outcome { padding-bottom: 1em; }
-.card-line::before {
+.card-goal::before {
+  content: "Goal:";
   font-weight: 700;
   color: var(--color-dark);
   margin-right: 0.3em;
 }
-.card-goal::before { content: "Goal:"; }
-.card-outcome::before { content: "Outcome:"; }
 
 .modal-quick { margin-top: 0.75rem; }
 .quick-list {

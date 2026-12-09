@@ -229,7 +229,7 @@ function initProjectsPage() {
             <div class="project-info">
                 <h3>${project.title}</h3>
                 ${project.goal
-                    ? `<p class="card-line card-goal">${project.goal}</p><p class="card-line card-outcome">${project.outcome || ''}</p>`
+                    ? `<p class="card-goal">${project.goal}</p>`
                     : `<p>${project.shortDesc}</p>`}
             </div>
         `;
