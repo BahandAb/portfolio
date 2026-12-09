@@ -776,6 +776,7 @@ footer {
 .modal-content.lightbox-mode .modal-header,
 .modal-content.lightbox-mode .modal-gallery,
 .modal-content.lightbox-mode .modal-text,
+.modal-content.lightbox-mode .modal-quick,
 .modal-content.lightbox-mode .close-btn {
   display: none !important;
 }
@@ -1205,4 +1206,60 @@ main .description {
     border-radius: 15px;
     font-size: 0.9rem;
     font-weight: 500;
+}
+/* --- Short project format (test) --- */
+.project-info p.card-line {
+  max-height: 3.3em;
+  padding: 0.15em 1.5em 0.35em 1.5em;
+}
+.project-info p.card-outcome { padding-bottom: 1em; }
+.card-line::before {
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-right: 0.3em;
+}
+.card-goal::before { content: "Goal:"; }
+.card-outcome::before { content: "Outcome:"; }
+
+.modal-quick { margin-top: 0.75rem; }
+.quick-list {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1rem;
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #333;
+}
+.quick-list dt {
+  font-weight: 700;
+  color: var(--color-modal-header);
+}
+.quick-list dd { margin: 0; }
+.quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1rem 0 0.5rem 0;
+}
+.quick-btn {
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 2px solid var(--color-modal-header);
+  background: var(--color-modal-header);
+  color: var(--color-light);
+  cursor: pointer;
+}
+.quick-btn:hover { background: var(--color-modal-link); border-color: var(--color-modal-link); }
+.quick-btn.secondary {
+  background: transparent;
+  color: var(--color-modal-header);
+}
+.quick-btn.secondary:hover { background: var(--color-badge-bg); }
+@media (max-width: 700px) {
+  .quick-list { grid-template-columns: 1fr; gap: 0.15rem; }
+  .quick-list dd { margin-bottom: 0.5rem; }
 }

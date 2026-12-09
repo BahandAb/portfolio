@@ -228,7 +228,9 @@ function initProjectsPage() {
             </div>
             <div class="project-info">
                 <h3>${project.title}</h3>
-                <p>${project.shortDesc}</p>
+                ${project.goal
+                    ? `<p class="card-line card-goal">${project.goal}</p><p class="card-line card-outcome">${project.outcome || ''}</p>`
+                    : `<p>${project.shortDesc}</p>`}
             </div>
         `;
         
@@ -267,7 +269,41 @@ function openProjectModal(projectId) {
     // --- 1. Populate Header & Text ---
     const headerEl = modalContent.querySelector('.modal-header');
     headerEl.innerHTML = `<div>${project.title}</div>${project.date ? `<div class="modal-subheader">${project.date}</div>` : ''}`;
-    modalContent.querySelector('.modal-text').innerHTML = project.longDesc;
+    const textEl = modalContent.querySelector('.modal-text');
+    textEl.innerHTML = project.longDesc;
+
+    // Short version (goal / outcome / the hard part) for projects that have it.
+    // The full write-up is then folded behind a button.
+    const quickEl = modalContent.querySelector('.modal-quick');
+    if (quickEl) {
+        if (project.goal) {
+            const rows = [
+                ['Goal', project.goal],
+                ['Outcome', project.outcome],
+                ['The hard part', project.hardPart]
+            ].filter(r => r[1]);
+            quickEl.innerHTML = `
+                <dl class="quick-list">${rows.map(r => `<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>
+                <div class="quick-actions">
+                    <button type="button" class="quick-btn" id="toggle-writeup" aria-expanded="false">Read the full write-up</button>
+                    <button type="button" class="quick-btn secondary" id="copy-ai-context">Copy AI context</button>
+                </div>`;
+            textEl.hidden = true;
+            const toggle = quickEl.querySelector('#toggle-writeup');
+            toggle.addEventListener('click', () => {
+                textEl.hidden = !textEl.hidden;
+                toggle.setAttribute('aria-expanded', String(!textEl.hidden));
+                toggle.textContent = textEl.hidden ? 'Read the full write-up' : 'Hide the full write-up';
+            });
+            const copyBtn = quickEl.querySelector('#copy-ai-context');
+            copyBtn.addEventListener('click', () => copyAiContext(project, copyBtn));
+            quickEl.hidden = false;
+        } else {
+            quickEl.innerHTML = '';
+            quickEl.hidden = true;
+            textEl.hidden = false;
+        }
+    }
     
     // --- 2. Populate Skills ---
         const skillsContainer = modalContent.querySelector('.modal-skills');
@@ -367,6 +403,60 @@ function openProjectModal(projectId) {
     modalContent.scrollTop = 0;
     modalContent.style.scrollBehavior = '';
     modalContent.focus(); // Focus for accessibility
+}
+
+/**
+ * Builds a plain-text prompt from what the page already says about a project,
+ * so a visitor can paste it into any AI chat and ask questions about it.
+ */
+function buildAiContext(project) {
+    const tmp = document.createElement('div');
+    tmp.innerHTML = project.longDesc || '';
+    tmp.querySelectorAll('li').forEach(li => li.prepend('- '));
+    tmp.querySelectorAll('p, li, ul').forEach(el => el.append('\n'));
+    const writeup = tmp.textContent.split('\n').map(l => l.trim()).filter(Boolean).join('\n');
+    const lines = [
+        'Below is a project from Bahand Abdulrahman\'s portfolio (bahandab.com).',
+        'Answer my questions using only this text. If something is not in it, say you don\'t know.',
+        '',
+        `Project: ${project.title}`,
+        project.date ? `Date: ${project.date}` : '',
+        project.role ? `Role: ${project.role}` : '',
+        project.collaborators ? `Collaborators: ${project.collaborators}` : '',
+        project.skills ? `Skills: ${project.skills}` : '',
+        project.goal ? `Goal: ${project.goal}` : '',
+        project.outcome ? `Outcome: ${project.outcome}` : '',
+        project.hardPart ? `The hard part: ${project.hardPart}` : '',
+        '',
+        'Full write-up:',
+        writeup
+    ];
+    return lines.filter((l, i) => l !== '' || lines[i - 1] !== '').join('\n').trim();
+}
+
+function copyAiContext(project, btn) {
+    const text = buildAiContext(project);
+    const done = () => {
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = 'Copy AI context'; }, 2000);
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+    } else {
+        fallbackCopy(text, done);
+    }
+}
+
+function fallbackCopy(text, done) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) { /* nothing to do */ }
+    document.body.removeChild(ta);
 }
 
 /**

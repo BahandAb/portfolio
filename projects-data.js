@@ -8,6 +8,9 @@ const projects = [
     date: 'Apr 2025 to present',
     status: 'Active',
     shortDesc: 'A phone mount and web app that streams one microscope to every student\'s device, so a whole class can see the same sample at once.',
+    goal: 'Let a whole class see one microscope at the same time, instead of taking turns for about 40 minutes.',
+    outcome: 'Tested with 80+ students at Madeira Elementary in Jan 2026. Provisional patent filed, and it is now its own venture.',
+    hardPart: 'My first version sent video straight between devices with WebRTC, and it could not keep up with a full class. I moved it to a LiveKit server.',
     longDesc: `
       <p><strong>Problem:</strong> Most classrooms share one microscope, so each student gets a few seconds at the eyepiece while everyone else waits. A teacher at Madeira Elementary told us that with one microscope and 25 students, getting every child a look takes about 40 minutes. I dealt with the same problem all through school, and that is why I started EagleVision in April 2025.</p>
 
@@ -126,6 +129,9 @@ const projects = [
     title: 'Whiteboard Robot (Polargraph)',
     date: 'Sep 2025 to Oct 2025',
     shortDesc: 'A successful polargraph-style whiteboard drawing robot built from scratch for an advanced programming course. It receives drawings from a custom web UI hosted on an ESP32 and draws them on a 1m x 1m surface.',
+    goal: 'Build a robot that draws on a classroom whiteboard, for our first Advanced Computer Programming project.',
+    outcome: 'Got a 100% A+. After one bug fix it could draw on the full 1m x 1m area.',
+    hardPart: 'Three designs failed before this one. Then we found we had put a diameter into a radius variable, which cut the drawing area in half.',
     longDesc: `
       <p>This was our Quarter 1 project for a new, open-ended Advanced Computer Programming course. Working with my friend Edwin Tenney, our goal was to create a robot that could draw on a classroom whiteboard. This project was defined by rapid iteration and overcoming significant design failures.</p>
       <p>Our initial ideas included:
@@ -290,6 +296,9 @@ const projects = [
     title: 'Dell Precision 7520 Restoration & Upgrade',
     date: 'Jul 2025',
     shortDesc: 'Acquired, diagnosed, and upgraded a discarded Dell Precision 7520 laptop, transforming it into a powerful modern system by maximizing RAM and uncovering a hidden NVMe SSD.',
+    goal: 'Fix up a 2016 Dell Precision that was headed for e-waste and make it my main laptop.',
+    outcome: 'Upgraded it to 32GB of RAM, and it replaced my 2019 HP laptop.',
+    hardPart: 'Windows showed two NVMe SSDs but I could only find one slot. The "SATA drive" turned out to be an adapter hiding the second SSD.',
     longDesc: `
       <p>This project began with a surprising discovery during cleanup at our Xavier IT workbench. We came across a bulky Dell laptop, seemingly from 2010, and initially relegated it to the e-waste pile. However, a closer look in the warehouse revealed a USB-C Thunderbolt port and an Intel i7 7th Gen processor - unusual for its apparent age. Further investigation of its serial number confirmed it was a Dell Precision 7520 from 2016, once touted as the "Most Powerful Laptop in the World." This machine boasted four SODIMM RAM slots, an NVMe M.2 SSD slot, Thunderbolt 3, and an NVIDIA Quadro M1200 GPU, indicating immense upgrade potential.</p>
       <p>After receiving permission to upgrade it with available parts and keep it, I immediately imaged it to Windows 11 at work. Upon setting it up at home, I was astonished by its inherent speed and modern feel. A peculiar mystery arose: the system reported two NVMe M.2 SSDs despite only one visible port and no apparent HDD, even though I'd seen a SATA drive shell.</p>
