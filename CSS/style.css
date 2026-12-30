@@ -1206,3 +1206,34 @@ main .description {
     font-size: 0.9rem;
     font-weight: 500;
 }
+/* --- Hover definitions (test) --- */
+.term {
+  position: relative;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  cursor: help;
+}
+.term::after {
+  content: attr(data-def);
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 6px);
+  width: max-content;
+  max-width: 260px;
+  padding: 0.45rem 0.6rem;
+  border-radius: 6px;
+  background: var(--color-modal-header);
+  color: #fff;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  white-space: normal;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+  z-index: 5;
+}
+.term:hover::after,
+.term:focus::after,
+.term.open::after {
+  opacity: 1;
+}

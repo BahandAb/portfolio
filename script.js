@@ -469,6 +469,13 @@ function setModalMedia(index) {
 /**
  * Sets up all listeners for the modal (close, arrows, keyboard).
  */
+// Tap a defined term to show or hide its definition (phones have no hover)
+document.addEventListener('click', function (e) {
+    const term = e.target.closest ? e.target.closest('.term') : null;
+    document.querySelectorAll('.term.open').forEach(el => { if (el !== term) el.classList.remove('open'); });
+    if (term) term.classList.toggle('open');
+});
+
 function setupModalListeners() {
     if (!modal) return;
 
