@@ -12,7 +12,7 @@ const projects = [
     longDesc: `
       <p><strong>Problem:</strong> Most classrooms share one microscope, so each student gets a few seconds at the eyepiece while everyone else waits. A teacher at Madeira Elementary told us that with one microscope and 25 students, getting every child a look takes about 40 minutes. I dealt with the same problem all through school, and that is why I started EagleVision in April 2025.</p>
 
-      <p><strong>What I built:</strong> A phone attaches to the microscope eyepiece with a 3D-printed mount, and the teacher starts a session in the browser. Students join with a code on their own laptops or tablets and see the live view, with tools to annotate, zoom, adjust the image and take snapshots. I built all of the software myself. The first version used peer-to-peer WebRTC (video sent directly between devices), which couldn't keep up with a full class, so I moved it to a LiveKit server (an open-source video streaming service). The phone mount is the open-source OpenOcular design, which I 3D printed and assembled. It costs under $3 to make. Eagle AI, a beta feature built on Google Gemini, lets users ask questions about what is on screen. EagleVision grew out of my DigiScope prototypes from May 2025.</p>
+      <p><strong>Description:</strong> A phone attaches to the microscope eyepiece with a 3D-printed mount, and the teacher starts a session in the browser. Students join with a code on their own laptops or tablets and see the live view, with tools to annotate, zoom, adjust the image and take snapshots. I built all of the software myself. The first version used peer-to-peer WebRTC (video sent directly between devices), which couldn't keep up with a full class, so I moved it to a LiveKit server (an open-source video streaming service). The phone mount is the open-source OpenOcular design, which I 3D printed and assembled. It costs under $3 to make. Eagle AI, a beta feature built on Google Gemini, lets users ask questions about what is on screen. EagleVision grew out of my DigiScope prototypes from May 2025.</p>
 
       <p><strong>Result:</strong>
         <ul>
@@ -56,7 +56,7 @@ const projects = [
     longDesc: `
       <p><strong>Problem:</strong> Gemmy was a project for my Advanced Computer Programming class: a robot that steers itself from live sensor readings using an AI model instead of hard-coded rules.</p>
 
-      <p><strong>What I built:</strong> Gemmy is a four-wheel mecanum robot (wheels that let it move in any direction). A Raspberry Pi running Python read ultrasonic distance sensors and a GY-521 IMU (a motion and orientation sensor), sent the readings to the Google Gemini API, and passed the returned movement commands to an Arduino that drove the motors. A Flask web dashboard streamed live data over WebSockets, including an animated radar view of nearby obstacles.</p>
+      <p><strong>Description:</strong> Gemmy is a four-wheel mecanum robot (wheels that let it move in any direction). A Raspberry Pi running Python read ultrasonic distance sensors and a GY-521 IMU (a motion and orientation sensor), sent the readings to the Google Gemini API, and passed the returned movement commands to an Arduino that drove the motors. A Flask web dashboard streamed live data over WebSockets, including an animated radar view of nearby obstacles.</p>
 
       <p><strong>Result:</strong> Gemmy ran from January to May 2026 and was the longest and most involved of my three projects for the class, alongside BoardBot and Archer AI. It has since been taken apart.</p>
     `,
