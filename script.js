@@ -470,6 +470,17 @@ function setModalMedia(index) {
  * Sets up all listeners for the modal (close, arrows, keyboard).
  */
 // Tap a defined term to show or hide its definition (phones have no hover)
+// Keep a definition box inside the screen
+function placeTermTip(term) {
+    const rect = term.getBoundingClientRect();
+    const tipWidth = Math.min(260, window.innerWidth - 32);
+    const overflow = rect.left + tipWidth - (window.innerWidth - 16);
+    term.style.setProperty('--tip-left', (overflow > 0 ? -overflow : 0) + 'px');
+}
+['mouseover', 'focusin'].forEach(type => document.addEventListener(type, function (e) {
+    const term = e.target.closest ? e.target.closest('.term') : null;
+    if (term) placeTermTip(term);
+}));
 document.addEventListener('click', function (e) {
     const term = e.target.closest ? e.target.closest('.term') : null;
     document.querySelectorAll('.term.open').forEach(el => { if (el !== term) el.classList.remove('open'); });
