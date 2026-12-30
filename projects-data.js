@@ -494,7 +494,7 @@ const projects = [
   {
     id: 'cooky-v2',
     featured: 5,
-    myPart: 'Edwin and I worked on the slides and intake, with help on the first designs from our mentor Itzha Lopez. I split the Java code into OpModes and Subsystems.',
+    myPart: 'Edwin and I worked on the slides and intake, with help on the first designs from our mentor Itzha Lopez. Aditya and I led the rewrite of the Java code, which split it into OpModes and Subsystems.',
     title: 'Cooky V2',
     date: 'Apr 2025',
     shortDesc: 'A ground-up redesign of the FTC robot, Cooky V2, featuring an entirely new drivetrain, custom extendo slides, and a pivoting intake, all controlled by a completely reworked, modular Java codebase.',
