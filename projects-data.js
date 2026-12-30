@@ -4,6 +4,8 @@
 const projects = [
   {
     id: 'eaglevision',
+    featured: 1,
+    myPart: 'I built all of the software, and 3D printed and assembled the open-source OpenOcular phone mount. I run EagleVision with co-founders Daiveion Greenwade and Sarah Hu.',
     title: 'EagleVision: Collaborative Microscopy Platform',
     date: 'Apr 2025 to present',
     status: 'Active',
@@ -47,6 +49,8 @@ const projects = [
   },
   {
     id: 'gemmy',
+    featured: 2,
+    myPart: 'My own project for my Advanced Computer Programming class, with no teammates. [Add what you built yourself and whether AI wrote any of the code.]',
     title: 'Gemmy: AI-Navigated Mecanum Robot',
     date: 'Jan 2026 to May 2026',
     status: 'Retired',
@@ -69,6 +73,7 @@ const projects = [
   },
   {
     id: 'ia-career-finder',
+    topic: 'software',
     title: 'IA Career Finder',
     date: 'Mar 2026',
     shortDesc: 'A React web app for INTERalliance that helps students explore tech career paths using Gemini 2.5 Flash-Lite via a Cloudflare Worker, with an admin panel for managing content.',
@@ -95,6 +100,8 @@ const projects = [
   },
   {
     id: 'archer-ai',
+    featured: 3,
+    myPart: "I built the archery game in Pygame and set it up as a Gymnasium environment. Edwin Tenney worked on it with me. [Add Edwin's part.]",
     title: 'Archer AI: Reinforcement Learning Archery Game',
     date: 'Dec 2025',
     status: 'Complete',
@@ -123,6 +130,8 @@ const projects = [
   },
   {
     id: 'whiteboard-polargraph',
+    featured: 4,
+    myPart: 'Built with Edwin Tenney. [Add your part.]',
     title: 'Whiteboard Robot (Polargraph)',
     date: 'Sep 2025 to Oct 2025',
     shortDesc: 'A successful polargraph-style whiteboard drawing robot built from scratch for an advanced programming course. It receives drawings from a custom web UI hosted on an ESP32 and draws them on a 1m x 1m surface.',
@@ -162,6 +171,7 @@ const projects = [
   },
   {
     id: 'whiteboard-rail',
+    topic: 'robotics',
     title: 'Whiteboard Robot (Vertical Rail Concept)',
     date: 'Sep 2025',
     shortDesc: 'The initial design concept for an advanced programming course project, detailing a whiteboard-drawing robot based on a vertical rail and wheel-driven system.',
@@ -181,6 +191,7 @@ const projects = [
   },
   {
     id: 'limelight-guide-video',
+    topic: 'robotics',
     title: 'FTC Limelight 3A Guide Video Tutorial',
     date: 'Aug 2025',
     shortDesc: 'A comprehensive, 7-minute video tutorial created for the FTC community, guiding beginners through the setup, documentation, and basic integration of the Limelight 3A vision camera.',
@@ -208,6 +219,7 @@ const projects = [
   },
   {
     id: 'lora-messaging-system',
+    topic: 'hardware',
     title: 'LoRa Off-the-Grid Messaging System',
     date: 'Aug 2025',
     shortDesc: 'An off-grid, long-range messaging system using LoRa. A laptop running a Python app messages a portable ESP32 "hotspot" that hosts a modern web UI for multiple devices to connect and reply.',
@@ -241,6 +253,7 @@ const projects = [
   },
   {
     id: 'lora-thermometer',
+    topic: 'hardware',
     title: 'LoRa Digital Thermometer & Receiver',
     date: 'Aug 2025',
     shortDesc: 'Developed a digital thermometer system using ESP32 and LoRa to transmit environmental data wirelessly to an Arduino-based receiver with an OLED display and custom 3D-printed case.',
@@ -267,6 +280,7 @@ const projects = [
   },
   {
     id: 'lenovo-e14-deployment',
+    topic: 'hardware',
     title: 'Lenovo E14 Laptop Acquisition & Deployment',
     date: 'Jul 2025',
     shortDesc: 'Secured, upgraded, and deployed 10 Lenovo E14 business-class laptops from Xavier University for educational initiatives and personal use, leveraging salvaged components.',
@@ -287,6 +301,8 @@ const projects = [
   },
   {
     id: 'dell-7520-restore',
+    featured: 6,
+    myPart: 'I upgraded the RAM and took the laptop apart, which is how I found the second SSD. Doug Hanson helped me find the bad RAM stick.',
     title: 'Dell Precision 7520 Restoration & Upgrade',
     date: 'Jul 2025',
     shortDesc: 'Acquired, diagnosed, and upgraded a discarded Dell Precision 7520 laptop, transforming it into a powerful modern system by maximizing RAM and uncovering a hidden NVMe SSD.',
@@ -313,6 +329,7 @@ const projects = [
   },
   {
     id: 'xavier-it-internship',
+    topic: 'hardware',
     title: 'Laptop Mass Imaging & Deployment',
     date: 'Summer 2025',
     shortDesc: 'Participated in a summer internship at Xavier University\'s IT Department, responsible for unboxing, imaging, and deploying 25% of all university computers.',
@@ -334,6 +351,7 @@ const projects = [
   },
   {
     id: 'digiscope-v2',
+    topic: 'microscopy',
     title: 'DigiScope V2: Phone Camera & Android APK Prototype',
     date: 'May 2025',
     shortDesc: 'Developed the second prototype of "DigiScope," shifting to use a phone\'s high-quality camera via an Android APK, with plans for a custom nosepiece mount to improve stability.',
@@ -357,6 +375,7 @@ const projects = [
   },
   {
     id: 'digiscope-v1',
+    topic: 'microscopy',
     title: 'DigiScope V1: Microscope Digitization Prototype',
     date: 'May 2025',
     shortDesc: 'Developed the first prototype of "DigiScope," a system to digitize a microscope\'s view using a Raspberry Pi and Pi Camera, with a custom 3D-printed adapter and a Qt Creator app.',
@@ -380,6 +399,7 @@ const projects = [
   },
   {
     id: 'limelight-proxy-v5',
+    topic: 'robotics',
     title: 'Limelight 3A: Wireless Proxy & Live Debugging (v5)',
     date: 'May 2025',
     shortDesc: 'Successfully implemented a wireless Limelight proxy on Leviathan, enabling live neural detector testing and diagnosing a critical wire fault, significantly streamlining vision system debugging.',
@@ -401,6 +421,7 @@ const projects = [
   },
   {
     id: 'microscope-insects',
+    topic: 'microscopy',
     title: 'Microscope Exploration: Insect Samples',
     date: 'May 2025',
     shortDesc: 'Conducted microscopic examination of insect samples, discovering intricate details like the scales on butterfly wings and even observing their cellular structure using an oil immersion lens.',
@@ -420,6 +441,7 @@ const projects = [
   },
   {
     id: 'arduino-score-tracker',
+    topic: 'robotics',
     title: 'Arduino Score Tracker for FTC',
     date: 'May 2025',
     shortDesc: 'Developed a prototype score tracker for the FTC "Into The Deep" season using an Arduino Leonardo and a 128x64 pixel OLED display, featuring a navigable UI with a rotary encoder and buttons.',
@@ -440,6 +462,7 @@ const projects = [
   },
   {
     id: 'protein-pedestal',
+    topic: 'hardware',
     title: 'Protein Pedestal',
     date: 'May 2025',
     shortDesc: 'Designed and 3D-printed an intricate nameplate for an AP Biology teacher, featuring a unique protein model behind each letter of her name, reflecting her passion for biology.',
@@ -470,6 +493,8 @@ const projects = [
   },
   {
     id: 'cooky-v2',
+    featured: 5,
+    myPart: 'Edwin and I worked on the slides and intake, with help on the first designs from our mentor Itzha Lopez. I split the Java code into OpModes and Subsystems.',
     title: 'Cooky V2',
     date: 'Apr 2025',
     shortDesc: 'A ground-up redesign of the FTC robot, Cooky V2, featuring an entirely new drivetrain, custom extendo slides, and a pivoting intake, all controlled by a completely reworked, modular Java codebase.',
@@ -495,6 +520,7 @@ const projects = [
   },
   {
     id: 'fume-extractor',
+    topic: 'hardware',
     title: 'Custom Soldering Fume Extractor',
     date: 'Mar 2025',
     shortDesc: 'Designed and fabricated a custom fume extractor for soldering by repurposing a salvaged fan, designing a 3D-printable mount, and building a power circuit with a rechargeable battery.',
@@ -515,6 +541,7 @@ const projects = [
   },
   {
     id: 'hp-pavilion-ssd-upgrade',
+    topic: 'hardware',
     title: 'HP Pavilion SSD Upgrade and System Optimization',
     date: 'Mar 2025',
     shortDesc: 'Replaced a proprietary HDD/Intel Optane setup with a single NVMe SSD, successfully migrating the operating system and dramatically improving the laptop\'s performance and battery efficiency.',
@@ -534,6 +561,7 @@ const projects = [
   },
   {
     id: '3d-printer-tuning',
+    topic: 'hardware',
     title: '3D Printer First-Layer Tuning',
     date: 'Mar 2025',
     shortDesc: 'Successfully tuned and leveled a 3D printer\'s print bed to achieve strong, consistent, and reliable first-layer adhesion.',
@@ -556,6 +584,7 @@ const projects = [
   },
   {
     id: 'leviathan-nn-v2',
+    topic: 'robotics',
     title: 'Leviathan: Neural Network Training (v2)',
     date: 'Feb 2025',
     shortDesc: 'Successfully retrained a neural network model for the Limelight camera, creating a driver-assist feature that autonomously aligns the drivetrain for specific "Sample" game pieces.',
@@ -576,6 +605,7 @@ const projects = [
   },
   {
     id: 'limelight-snapscript-v3',
+    topic: 'robotics',
     title: 'Limelight 3A: Python SnapScript (v3) with minAreaRect',
     date: 'Feb 2025',
     shortDesc: 'Developed a third version of the Python SnapScript using minAreaRect to generate precise polygon bounding boxes from color thresholding and edge detection, with guidance from an Oracle mentor.',
@@ -598,6 +628,7 @@ const projects = [
   },
   {
     id: 'budget-pc-build',
+    topic: 'hardware',
     title: 'Budget PC Build',
     date: 'Feb 2025',
     shortDesc: 'Successfully built a custom PC for under $600 by strategically sourcing parts, which resulted in a machine that outperformed pre-built computers costing over $1000.',
@@ -620,6 +651,7 @@ const projects = [
   },
   {
     id: 'ftc-sponsorship-video',
+    topic: 'robotics',
     title: 'FTC Sponsorship Video Short',
     date: 'Feb 2025',
     shortDesc: 'A 30-second promotional video created to showcase the team\'s technical projects, including computer vision development, for potential sponsors at the 2025 INTERalliance TechOlympics.',
@@ -639,6 +671,7 @@ const projects = [
   },
   {
     id: 'limelight-snapscript-v2',
+    topic: 'robotics',
     title: 'Limelight 3A: Python SnapScript Vision (v2)',
     date: 'Feb 2025',
     shortDesc: 'Advanced the Python SnapScript vision system to utilize aspect ratio for sample orientation, enabling autonomous detection and auto-rotation for all three sample colors (red, yellow, blue) for the competition robot.',
@@ -660,6 +693,7 @@ const projects = [
   },
   {
     id: 'limelight-snapscript-v1',
+    topic: 'robotics',
     title: 'Limelight 3A: Python SnapScript Vision (v1)',
     date: 'Feb 2025',
     shortDesc: 'Developed the first iteration of a Python SnapScript vision system for Leviathan, utilizing OpenCV for color and edge detection to identify single "Sample" game pieces.',
@@ -682,6 +716,7 @@ const projects = [
   },
   {
     id: 'nn-dataset-v1',
+    topic: 'robotics',
     title: 'Making a Dataset',
     date: 'Jan 2025',
     shortDesc: 'The first attempt at training a neural network for Leviathan using a Limelight-provided Google Colab notebook and a tflite model, aimed at improving autonomous "Sample" detection.',
@@ -705,6 +740,7 @@ const projects = [
   },
   {
     id: 'esp32-rc-car',
+    topic: 'robotics',
     title: 'ESP32 RC Car',
     date: 'Jan 2025',
     shortDesc: 'An ambitious attempt to control an RC car drivetrain via Bluetooth using an ESP32 and a Dualshock 4 controller, integrated with a Raspberry Pi 4 for live FPV camera feedback.',
@@ -738,6 +774,7 @@ const projects = [
   },
   {
     id: 'rpi4-fan-adapter',
+    topic: 'hardware',
     title: 'Raspberry Pi 4 Custom Fan Adapter',
     date: 'Dec 2024',
     shortDesc: 'Designed and 3D-printed a custom adapter to mount a large, upcycled fan from an air hockey game onto a Raspberry Pi 4 case for powerful cooling, involving creative 3D pen repairs.',
@@ -757,6 +794,7 @@ const projects = [
   },
   {
     id: 'webcam-mount-repair',
+    topic: 'hardware',
     title: 'Custom 3D-Printed Webcam Mount & Repair',
     date: 'Dec 2024',
     shortDesc: 'Designed and 3D-printed a custom, cage-like clamping mechanism with an adjustable ball joint for a USB webcam to mount on a large desk monitor, including an unexpected and creative repair process.',
@@ -778,6 +816,7 @@ const projects = [
   },
   {
     id: 'dashcam-mount',
+    topic: 'hardware',
     title: 'Custom 3D-Printed Dash Cam Mount',
     date: 'Dec 2024',
     shortDesc: 'Designed and 3D-printed a replacement ball joint and clipping mechanism for a car\'s dash camera mount, solving a real-world hardware issue.',
@@ -797,6 +836,7 @@ const projects = [
   },
   {
     id: 'limelight-color-threshold',
+    topic: 'robotics',
     title: 'Limelight 3A: Color Thresholding',
     date: 'Dec 2024',
     shortDesc: 'Integrated a Limelight 3A camera for autonomous detection and slow approach of yellow "Sample" game pieces using color thresholding.',
@@ -819,6 +859,7 @@ const projects = [
   },
   {
     id: 'car-dealership-plaque',
+    topic: 'hardware',
     title: 'Custom 3D-Printed Car Dealership Name Plaque',
     date: 'Nov 2024',
     shortDesc: 'Designed and 3D-printed a custom name plaque for a car dealership owner, incorporating pen holders and a Dodge Challenger design, finished with metallic accents.',
@@ -839,6 +880,7 @@ const projects = [
   },
   {
     id: 'rooky-bot-claw-v4',
+    topic: 'robotics',
     title: 'FTC "Rooky" Bot: Claw Redesign (v4)',
     date: 'Nov 2024',
     shortDesc: 'A redesigned and improved robot claw, 3D-printed in Navy PLA, featuring enhanced ground clearance, a stable U-channel mount, and improved block acquisition for two-driver operation.',
@@ -866,6 +908,7 @@ const projects = [
   },
   {
     id: 'rooky-bot-collision-v3',
+    topic: 'robotics',
     title: 'FTC "Rooky" Bot: Autonomous April Tag Cycler with Collision Avoidance (v3)',
     date: 'Nov 2024',
     shortDesc: 'Enhanced the "Rooky" robot\'s autonomous April Tag cycling by integrating a physical distance sensor for collision avoidance, enabling robust navigation and recovery from interference.',
@@ -885,6 +928,7 @@ const projects = [
   },
   {
     id: 'rooky-bot-apriltag-v2',
+    topic: 'robotics',
     title: 'FTC "Rooky" Bot: Autonomous April Tag Cycler (v2)',
     date: 'Nov 2024',
     shortDesc: 'Integrated a USB webcam for April Tag detection and developed an autonomous program for the "Rooky" robot to detect, approach, and cycle through a sequence of April Tags (12, 13, 14, 15).',
@@ -913,6 +957,7 @@ const projects = [
   },
   {
     id: 'rooky-bot-claw-v1',
+    topic: 'robotics',
     title: 'FTC "Rooky" Bot: Claw & Turtle Mode (v1)',
     date: 'Oct 2024',
     shortDesc: 'Designed and tested a 3D-printed claw to score colored targets and implemented a "Turtle mode" for the drivetrain, allowing speed toggling with haptic feedback.',
@@ -945,6 +990,7 @@ const projects = [
   },
   {
     id: 'rooky-bot-drivetrain',
+    topic: 'robotics',
     title: 'FTC "Rooky" Robot Drivetrain (Team 6133)',
     date: 'Oct 2024',
     shortDesc: 'Developed the foundational drivable mecanum drivetrain for the first "Rooky" robot as part of FTC Team 6133 "The NUTS!", programmed in Java using Android Studio.',
@@ -964,6 +1010,7 @@ const projects = [
   },
   {
     id: 'buzzer-music-player',
+    topic: 'hardware',
     title: 'Simple Buzzer Music Player',
     date: 'Oct 2024',
     shortDesc: 'A basic electronics project where I assembled a buzzer circuit and used pre-made code to play musical tunes.',
@@ -983,6 +1030,7 @@ const projects = [
   },
   {
     id: 'kurdistan-astrophotography',
+    topic: 'other',
     title: 'Astrophotography in Kurdistan',
     date: 'Summer 2024',
     shortDesc: 'Captured stunning astrophotographs of stars and cityscapes in the mountains of Slemani, Kurdistan, using a mobile phone.',
@@ -1003,6 +1051,7 @@ const projects = [
   },
   {
     id: 'ap-seminar-game',
+    topic: 'software',
     title: 'Logical Fallacies: The Game (AP Seminar Project)',
     date: 'May 2024',
     shortDesc: 'An interactive educational game developed for AP Seminar, designed to teach logical fallacies through multiple levels and an end boss, featuring a custom soundtrack.',
@@ -1028,6 +1077,7 @@ const projects = [
   },
   {
     id: 'arduino-button-deck',
+    topic: 'hardware',
     title: 'Arduino Leonardo Button Deck',
     date: 'Jan 2024',
     shortDesc: 'A custom Arduino Leonardo-based button deck featuring a rotary encoder for cycling through four distinct keyboard command profiles, indicated by LEDs, and four programmable snap buttons for versatile input.',
@@ -1049,6 +1099,7 @@ const projects = [
   },
   {
     id: 'home-barista',
+    topic: 'other',
     title: 'Home Barista',
     date: 'Dec 2023',
     shortDesc: 'Learned the art of making lattes from scratch, using simple household items like a mason jar for frothing milk and instant coffee for the base.',
@@ -1069,6 +1120,7 @@ const projects = [
   },
   {
     id: 'hp-laptop-reimage',
+    topic: 'hardware',
     title: 'HP Laptop Upgrade & OS Reimage',
     date: 'Dec 2023',
     shortDesc: 'Upgraded a personal HP laptop by replacing the battery and upgrading the RAM, and resolved performance issues by reimaging the operating system back to Windows 10 after a problematic Windows 11 upgrade.',
@@ -1088,6 +1140,7 @@ const projects = [
   },
   {
     id: 'msa-website',
+    topic: 'software',
     title: 'MSA Club Website Development',
     date: 'Jan 2023 to May 2024',
     shortDesc: 'Developed and maintained the official MSA (Muslim Student Association) club website, initially in collaboration and later as a solo developer.',
@@ -1107,6 +1160,7 @@ const projects = [
   },
   {
     id: 'corolla-screen-upgrade',
+    topic: 'hardware',
     title: 'Car Infotainment System Upgrade',
     date: 'Fall 2023',
     shortDesc: 'Upgraded our 2006 Corolla\'s radio to a modern infotainment screen, involving removal of the old unit, installation of the new screen, and wire crimping.',
@@ -1125,6 +1179,7 @@ const projects = [
   },
   {
     id: 'arduino-steering-wheel',
+    topic: 'hardware',
     title: 'Arduino Leonardo Steering Wheel Dashboard',
     date: 'Fall 2023',
     shortDesc: 'A custom dashboard attachment for a steering wheel, built with an Arduino Leonardo, that emulates keyboard strokes and features a parking brake status LED.',
@@ -1145,6 +1200,7 @@ const projects = [
   },
   {
     id: 'tree-fence-project',
+    topic: 'other',
     title: 'Tree Removal & Fence Reconstruction',
     date: 'Fall 2023',
     shortDesc: 'A wild adventure in the backyard involving tree-chopping, teamwork, and an unexpected fence demolition (and subsequent resurrection).',
@@ -1163,6 +1219,7 @@ const projects = [
   },
   {
     id: 'early-coursework',
+    topic: 'software',
     title: 'Early Coursework: Intro Programming and Design',
     date: 'Jan 2022 to May 2023',
     status: 'Complete',
@@ -1205,6 +1262,7 @@ const projects = [
   },
   {
     id: 'nerf-rover',
+    topic: 'robotics',
     title: 'Custom Nerf Arduino/VEX Rover',
     date: 'Sep 2022',
     shortDesc: 'A VEX robotics spider kit was repurposed into a custom remote-controlled tank with a custom drivetrain, controlled by a VEX controller, and a triggered nerf gun mechanism, controlled by an IR remote.',

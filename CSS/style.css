@@ -1206,3 +1206,28 @@ main .description {
     font-size: 0.9rem;
     font-weight: 500;
 }
+/* --- Featured projects and topic groups --- */
+.projects-section-title {
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 0 5px rgba(0,0,0,0.7);
+  font-size: 1.8rem;
+  margin: 2.5rem 0 0.5rem;
+  position: relative;
+  z-index: 1;
+}
+.projects-group-title {
+  color: #fff;
+  text-shadow: 0 0 5px rgba(0,0,0,0.7);
+  font-size: 1.3rem;
+  margin: 1.5rem 3vw 0;
+  position: relative;
+  z-index: 1;
+}
+.my-part {
+  background: var(--color-badge-role-bg);
+  border-left: 4px solid var(--color-badge-role-border);
+  padding: 0.6rem 0.9rem;
+  border-radius: 6px;
+  margin: 0 0 1rem;
+}
