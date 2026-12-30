@@ -176,50 +176,12 @@ function handleThumbError(imgEl, fullSrc) {
 /**
  * Main function to build the project grid on page load.
  */
-const PROJECT_GROUPS = [
-    { key: 'robotics', label: 'Robotics' },
-    { key: 'microscopy', label: 'Microscopy' },
-    { key: 'hardware', label: 'Hardware, repair and making' },
-    { key: 'software', label: 'Software' },
-    { key: 'other', label: 'Other' }
-];
-
 function initProjectsPage() {
-    const featuredGrid = document.querySelector('.project-grid');
-    if (!featuredGrid) return; // Exit if we're not on the projects page
+    const grid = document.querySelector('.project-grid');
+    if (!grid) return; // Exit if we're not on the projects page
 
-    // Featured projects go in the first grid, in their set order
-    const featured = projects.filter(p => p.featured).sort((a, b) => a.featured - b.featured);
-    featured.forEach(project => featuredGrid.appendChild(buildProjectCard(project)));
-
-    // The rest go under "More projects", one grid per topic, newest first as in the data
-    const container = featuredGrid.parentNode;
-    const more = document.createElement('h2');
-    more.className = 'projects-section-title';
-    more.textContent = 'More projects';
-    container.appendChild(more);
-    PROJECT_GROUPS.forEach(group => {
-        const items = projects.filter(p => !p.featured && (p.topic || 'other') === group.key);
-        if (!items.length) return;
-        const heading = document.createElement('h3');
-        heading.className = 'projects-group-title';
-        heading.textContent = `${group.label} (${items.length})`;
-        container.appendChild(heading);
-        const grid = document.createElement('section');
-        grid.className = 'project-grid';
-        items.forEach(project => grid.appendChild(buildProjectCard(project)));
-        container.appendChild(grid);
-    });
-
-    // Now that every card is laid out, trim descriptions that overflow
-    document.querySelectorAll('.project-info p').forEach(fitClampedText);
-
-    // Add event listeners for the modal (close button, etc.)
-    setupModalListeners();
-}
-
-function buildProjectCard(project) {
-    {
+    // 1. Loop through the 'projects' array (from projects-data.js)
+    projects.forEach(project => {
         // 2. Create an HTML string for each project card
         const card = document.createElement('article');
         card.className = 'project-card';
@@ -279,8 +241,15 @@ function buildProjectCard(project) {
             }
         });
 
-        return card;
-    }
+        // 4. Append the new card to the grid
+        grid.appendChild(card);
+    });
+
+    // 5. Now that every card is laid out, trim descriptions that overflow
+    document.querySelectorAll('.project-info p').forEach(fitClampedText);
+
+    // 6. Add event listeners for the modal (close button, etc.)
+    setupModalListeners();
 }
 
 /**
