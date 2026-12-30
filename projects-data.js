@@ -5,7 +5,6 @@ const projects = [
   {
     id: 'eaglevision',
     featured: 1,
-    myPart: 'I built all of the software, and 3D printed and assembled the open-source OpenOcular phone mount. I run EagleVision with co-founders Daiveion Greenwade and Sarah Hu.',
     title: 'EagleVision: Collaborative Microscopy Platform',
     date: 'Apr 2025 to present',
     status: 'Active',
@@ -50,7 +49,6 @@ const projects = [
   {
     id: 'gemmy',
     featured: 2,
-    myPart: 'My own project for my Advanced Computer Programming class, with no teammates. [Add what you built yourself and whether AI wrote any of the code.]',
     title: 'Gemmy: AI-Navigated Mecanum Robot',
     date: 'Jan 2026 to May 2026',
     status: 'Retired',
@@ -101,7 +99,6 @@ const projects = [
   {
     id: 'archer-ai',
     featured: 3,
-    myPart: "I built the archery game in Pygame and set it up as a Gymnasium environment. Edwin Tenney worked on it with me. [Add Edwin's part.]",
     title: 'Archer AI: Reinforcement Learning Archery Game',
     date: 'Dec 2025',
     status: 'Complete',
@@ -131,7 +128,6 @@ const projects = [
   {
     id: 'whiteboard-polargraph',
     featured: 4,
-    myPart: 'Built with Edwin Tenney. [Add your part.]',
     title: 'Whiteboard Robot (Polargraph)',
     date: 'Sep 2025 to Oct 2025',
     shortDesc: 'A successful polargraph-style whiteboard drawing robot built from scratch for an advanced programming course. It receives drawings from a custom web UI hosted on an ESP32 and draws them on a 1m x 1m surface.',
@@ -302,7 +298,6 @@ const projects = [
   {
     id: 'dell-7520-restore',
     featured: 6,
-    myPart: 'I upgraded the RAM and took the laptop apart, which is how I found the second SSD. Doug Hanson helped me find the bad RAM stick.',
     title: 'Dell Precision 7520 Restoration & Upgrade',
     date: 'Jul 2025',
     shortDesc: 'Acquired, diagnosed, and upgraded a discarded Dell Precision 7520 laptop, transforming it into a powerful modern system by maximizing RAM and uncovering a hidden NVMe SSD.',
@@ -494,7 +489,6 @@ const projects = [
   {
     id: 'cooky-v2',
     featured: 5,
-    myPart: 'Edwin and I worked on the slides and intake, with help on the first designs from our mentor Itzha Lopez. Aditya and I led the rewrite of the Java code, which split it into OpModes and Subsystems.',
     title: 'Cooky V2',
     date: 'Apr 2025',
     shortDesc: 'A ground-up redesign of the FTC robot, Cooky V2, featuring an entirely new drivetrain, custom extendo slides, and a pivoting intake, all controlled by a completely reworked, modular Java codebase.',

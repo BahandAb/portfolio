@@ -298,8 +298,7 @@ function openProjectModal(projectId) {
     // --- 1. Populate Header & Text ---
     const headerEl = modalContent.querySelector('.modal-header');
     headerEl.innerHTML = `<div>${project.title}</div>${project.date ? `<div class="modal-subheader">${project.date}</div>` : ''}`;
-    const myPartHtml = project.myPart ? `<p class="my-part"><strong>My part:</strong> ${project.myPart}</p>` : '';
-    modalContent.querySelector('.modal-text').innerHTML = myPartHtml + project.longDesc;
+    modalContent.querySelector('.modal-text').innerHTML = project.longDesc;
     
     // --- 2. Populate Skills ---
         const skillsContainer = modalContent.querySelector('.modal-skills');
